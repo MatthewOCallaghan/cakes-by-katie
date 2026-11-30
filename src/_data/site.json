@@ -1,6 +1,6 @@
 {
     "christmas": {
-        "enabled": false,
+        "enabled": true,
         "showPrices": false
     },
     "name": "Cakes by Katie",
