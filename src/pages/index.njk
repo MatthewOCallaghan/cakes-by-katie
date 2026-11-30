@@ -10,7 +10,7 @@ preloadImages:
     media: "(orientation: landscape)"
   - href: /images/landing-mobile-poster.webp
     media: "(orientation: portrait)"
-# Snow particles for the hero, loaded only when the Christmas flag is on. Still from a CDN,
+# Snow particles for the hero, loaded only when site.christmas.festive is on. Still from a CDN,
 # unlike Swiper — worth self-hosting next time this is switched on.
 christmasHeadScripts:
   - https://cdn.jsdelivr.net/npm/tsparticles-preset-snow@2/tsparticles.preset.snow.bundle.min.js
@@ -85,7 +85,7 @@ christmasScripts:
         })();
     </script>
 
-    {% if site.christmas.enabled %}
+    {% if site.christmas.festive %}
         <div id="snow-particles"></div>
     {% endif %}
 
@@ -161,7 +161,7 @@ christmasScripts:
 
 {% include "featured-in.njk" %}
 
-{% if site.christmas.enabled %}
+{% if site.christmas.homepageCollection %}
 <section id="christmas">
 
     {{ pictureElement("backgrounds/christmas-tree", "Christmas background", "100vw") }}
@@ -171,7 +171,7 @@ christmasScripts:
             <div class="christmas-contents">
                 <div class="christmas-text">
                     <h2>The Christmas Collection</h2>
-                    <P>Welcome to a season of sweet delights! Whether you're planning a festive family gathering, searching for the perfect gift, or looking to add some magic to your stockings, my Christmas Collection is here to delight your senses and sweeten your celebrations! Order now for collection between 20<sup>th</sup> to 24<sup>th</sup> December.</p>
+                    <P>Welcome to a season of sweet delights! Whether you're planning a festive family gathering, searching for the perfect gift, or looking to add some magic to your stockings, my Christmas Collection is here to delight your senses and sweeten your celebrations! Order now for collection {% if site.christmas.pricesAndDates %}between {{ site.christmas.collectionDates | safe }}{% else %}in the lead up to Christmas{% endif %}.</p>
                 </div>
                 <div class="christmas-collection-link">
                     <a

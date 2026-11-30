@@ -70,7 +70,7 @@
                 font-family: inherit;
                 position: relative;
 
-                // Santa hat on the first word of the hero, switched on by site.christmas.enabled
+                // Santa hat on the first word of the hero, switched on by site.christmas.festive
                 // (see src/_data/site.json), which puts the `christmas` class on <body>.
                 body.christmas &::before {
                     content: '';
