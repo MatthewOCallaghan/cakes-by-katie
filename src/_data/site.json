@@ -1,7 +1,9 @@
 {
     "christmas": {
-        "enabled": false,
-        "showPrices": false
+        "festive": true,
+        "homepageCollection": false,
+        "pricesAndDates": false,
+        "collectionDates": "20<sup>th</sup> to 24<sup>th</sup> December"
     },
     "name": "Cakes by Katie",
     "share": {

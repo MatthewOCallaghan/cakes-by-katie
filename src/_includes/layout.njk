@@ -76,8 +76,8 @@
             <script src="{{ src }}"></script>
         {% endfor %}
         {# Seasonal head scripts. Kept in the page's own front matter, gated here on the same
-        site.christmas.enabled flag as every other festive switch. #}
-        {% if site.christmas.enabled %}
+        site.christmas.festive flag as the other festive touches. #}
+        {% if site.christmas.festive %}
             {% for src in christmasHeadScripts or [] %}
                 <script src="{{ src }}"></script>
             {% endfor %}
@@ -199,11 +199,11 @@
         </script>
 
     </head>
-    {# Seasonal switches live in src/_data/site.json; the CSS keys off these classes so the
-       Christmas styling is one flag rather than a hunt for commented-out rules. #}
+    {# Seasonal switches live in src/_data/site.json (see "Changes for Christmas" in the README);
+       the CSS keys off these classes rather than commented-out rules. #}
     {%- set bodyClasses = [] -%}
-    {%- if site.christmas.enabled -%}{%- set bodyClasses = bodyClasses.concat(["christmas"]) -%}{%- endif -%}
-    {%- if site.christmas.showPrices -%}{%- set bodyClasses = bodyClasses.concat(["christmas-prices"]) -%}{%- endif -%}
+    {%- if site.christmas.festive -%}{%- set bodyClasses = bodyClasses.concat(["christmas"]) -%}{%- endif -%}
+    {%- if site.christmas.pricesAndDates -%}{%- set bodyClasses = bodyClasses.concat(["christmas-prices"]) -%}{%- endif -%}
     <body{% if bodyClasses.length %} class="{{ bodyClasses | join(" ") }}"{% endif %}>
         {% from "macros/picture.njk" import pictureElement with context %}
 
@@ -283,7 +283,7 @@
                                     {# In December the Christmas link moves to the top of the menu and gets
                                        the festive treatment; the rest of the year it sits in date order at
                                        the bottom with everything else. #}
-                                    {% if site.christmas.enabled %}
+                                    {% if site.christmas.festive %}
                                         <li>
                                             <a href="/occasions/christmas" class="christmas">
                                                 {{ pictureElement("portfolio/" ~ portfolio['ruby-reindeer'].squareImage, "Christmas cake", "50px") }}
@@ -292,7 +292,7 @@
                                         </li>
                                     {% endif %}
                                     {% for link in navigation.listedOccasions %}
-                                        {% if not (site.christmas.enabled and link.href == "/occasions/christmas") %}
+                                        {% if not (site.christmas.festive and link.href == "/occasions/christmas") %}
                                             <li>
                                                 <a href="{{ link.href }}">
                                                     {{ pictureElement(("portfolio/" ~ portfolio[link.thumb.cake].squareImage) if link.thumb.cake else link.thumb.image, link.thumbAlt, "50px") }}
@@ -314,7 +314,7 @@
                     <div id="mobile-nav-image">
                         {{ pictureElement("features/ukwha-2025-finalist", "UK Weddings and Honeymoons Awards Wedding Cake Designer Finalist 2025 Rosette", "126px") }}
 
-                        {% if site.christmas.enabled %}
+                        {% if site.christmas.festive %}
                             {{ pictureElement("christmas/white-reindeer-cutout", "White reindeer cake", "169px") }}
                         {% else %}
                             {{ pictureElement("cake-cutouts/parker-penguin", "Parker penguin", "169px") }}
@@ -456,7 +456,7 @@
         {% for script in scripts or [] %}
             <script type="text/javascript" src="/js/{{ script.src }}"{{ " defer" if script.defer }}></script>
         {% endfor %}
-        {% if site.christmas.enabled %}
+        {% if site.christmas.festive %}
             {% for script in christmasScripts or [] %}
                 <script type="text/javascript" src="/js/{{ script.src }}"{{ " defer" if script.defer }}></script>
             {% endfor %}

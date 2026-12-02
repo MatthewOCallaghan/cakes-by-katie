@@ -134,16 +134,21 @@ Page descripotions, anniversary c akes
 
 # Changes for Christmas
 
-Set `christmas.enabled` to `true` in `src/_data/site.json`. That one flag switches on:
+There are three separate switches under `christmas` in `src/_data/site.json`:
+
+`festive` — the festive touches around the site:
 
 - the styled Christmas link at the top of the Occasions menu, in place of the normal one at the bottom
 - the reindeer image in the mobile menu, in place of the penguin
 - the snow and the Christmas hat in the homepage hero
-- the Christmas section on the homepage
 
-Set `christmas.showPrices` to `true` once prices on the Christmas page have been updated for the
-season; leaving it `false` hides the price labels and deals.
+`homepageCollection` — the red Christmas Collection box on the homepage, between "As featured in"
+and the contact section.
+
+`pricesAndDates` — the prices, deals and collection dates on the Christmas page (and the dates in
+the homepage box). While it's `false`, prices and deals are hidden and the text says "in the lead up
+to Christmas" instead of dates. The dates themselves are set in `collectionDates`.
 
 Still a manual edit each year:
 
-- collection dates in the Christmas page text and the bottom panel CTA
+- `collectionDates`, before switching on `pricesAndDates`

@@ -7,8 +7,11 @@ heading:
   image:
     path: backgrounds/christmas-tree
     alt: Christmas tree background
+# The collection dates (and prices) only show once site.christmas.pricesAndDates is on.
+eleventyComputed:
+  cta:
+    text: "Order now for collection {% if site.christmas.pricesAndDates %}between {{ site.christmas.collectionDates | safe }}{% else %}in the lead up to Christmas{% endif %}"
 cta:
-  text: Order now for collection in the lead up to Christmas
   image:
     path: backgrounds/santa-and-child
     alt: Santa Claus and child background
@@ -23,7 +26,7 @@ headScripts:
 ---
 <section class="intro">
     <div class="intro-inner">
-        <p>'Tis the season to treat yourself and loved ones! Explore my festive Christmas Collection, ideal for family gatherings, gifts and stocking fillers, available for collection in the lead up to Christmas. Don't see exactly what you're looking for? Just let me know and I'll give you a customised quote. Make this Christmas extra special with Cakes by Katie.</p>
+        <p>'Tis the season to treat yourself and loved ones! Explore my festive Christmas Collection, ideal for family gatherings, gifts and stocking fillers, available for collection {% if site.christmas.pricesAndDates %}between {{ site.christmas.collectionDates | safe }}{% else %}in the lead up to Christmas{% endif %}. Don't see exactly what you're looking for? Just let me know and I'll give you a customised quote. Make this Christmas extra special with Cakes by Katie.</p>
 
         <div class="cta">
             {# h2: this sits directly under the page's h1, with the page's first h3 further down, so an
