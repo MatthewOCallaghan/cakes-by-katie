@@ -20,6 +20,11 @@ Decided so far (4 Dec 2026):
 - The wedding cake content is too much for one page and needs a better name than "Wedding cakes". It's likely to be split into two pages: cake styles, and design details.
 - **Premium, not a word dump.** Lead with photos and show examples (more than the brochure does), keep the words short, and leave plenty of space.
 
+- **Weddings dropdown (Katie's version, 4 Dec 2026):** Your Wedding · Your Dream Cake · Dessert Tables · Pricing · Tasting Boxes · Favours
+  - "Your Wedding" is the main wedding page (welcome, how it works, awards, best photos, testimonials), placed first so people actually click it
+  - "Your Dream Cake" holds the cake styles and design details on one page, photo-led, with the "On this page" bar
+  - Order still open to small tweaks
+
 Superseded below: the single shared Dessert tables page, and the single Tasting boxes page. Both are now split into wedding and celebration versions.
 
 ---
