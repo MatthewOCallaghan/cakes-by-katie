@@ -37,6 +37,17 @@ Use Title Case for every menu item.
 
 The main Weddings page has to be the first dropdown item, as people (especially on phones) won't click "Weddings" itself.
 
+**Celebrations dropdown: AGREED (4 Dec 2026), open to tweaks at the design stage**
+0. **Seasonal item, at the top, only during its season:** Valentine's, Mother's Day, Easter, Father's Day, Christmas and so on. Each switches on and off by date.
+1. **Your Celebration:** a short intro, how ordering works, the occasions
+2. **Celebration Cakes:** starts with a nice intro section, then the priced examples, plus the heart and vintage cakes
+3. **Cupcakes:** starts with a good intro explaining what Katie does, then leads into prices
+4. **Dessert Tables:** the party version, with its own options and prices
+5. **Party Favours**
+6. **[New name needed]:** the tasting box sold as a gift. The name must make it clear it's a tasting box.
+
+To decide: the date window for each season, and whether Mother's Day and Father's Day get new pages (the site has Christmas, Valentine's and Easter pages already).
+
 Superseded below: the single shared Dessert tables page, and the single Tasting boxes page. Both are now split into wedding and celebration versions.
 
 ---
