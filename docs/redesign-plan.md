@@ -10,6 +10,8 @@ How we're working (agreed 4 Dec 2026):
 
 Pricing across the whole website needs reviewing as part of this.
 
+Proposed page-by-page structure: see `site-structure.md`.
+
 ---
 
 ## New content areas
@@ -49,7 +51,8 @@ Pricing across the whole website needs reviewing as part of this.
 - **Spending guide:** what couples typically spend, so bigger budgets can see they're in the right place
 
 ### G. Wedding brochure content
-- Waiting on Katie to upload the brochure
+- Brochure received (2026–28 edition). Its content is mapped to pages in `site-structure.md`
+- Katie also wants to add more to the brochure, so it stays in step with the site
 
 ---
 

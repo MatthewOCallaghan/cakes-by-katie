@@ -1,0 +1,111 @@
+# Proposed site structure: what goes on which page
+
+Draft, 4 Dec 2026. **TBC** marks a space we keep in the design for content that's still being worked out.
+"Brochure p.X" means the content comes from the 2026–28 wedding brochure.
+
+## Main menu
+
+**Weddings** · **Celebrations** · **Tasting boxes** · **Flavours** · **Portfolio** · **About** · *Enquire* (button)
+
+Weddings comes first and gets the most space. Celebrations is still there but sits second.
+
+---
+
+## Weddings
+
+### Weddings (the main wedding page)
+- Short welcome and why choose Katie (warm, confident, upmarket)
+- UKWHA 2025 finalist badge and other awards
+- A selection of the best wedding cakes, large photos
+- Links to every page below
+- Preview of featured weddings
+- Wedding testimonials
+- Enquire
+
+### Wedding cakes
+- Cake styles, each with a large photo: **semi-naked, buttercream, fondant** (brochure p.7–9), including which dietary options each style allows
+- Design choices: finishes, flavours, decoration (already on the site)
+- Floral decoration: real, pressed, dried, silk, fondant (brochure p.12)
+- Decorations and finishing touches: design details, toppers, personal items, stands (brochure p.11)
+- Alternative tiers: dummy tiers, unique tiers such as acrylic or floating, alternatives to cake (brochure p.10)
+- Gallery of wedding cakes
+
+### Your wedding journey *(the "wedding experience")*
+- The process: discuss options → tasting → consultation → final touches (brochure p.3)
+- Tasting, linking to tasting boxes
+- On your big day: liaising with the venue and florist, morning set-up, hidden until the room turnaround (brochure p.14)
+- Booking: £100 date reservation, balance due 30 days before (brochure p.15)
+
+### Sizes and prices
+- Rule of thumb: cater for about 75% of guests (brochure p.4)
+- Popular sizes and portions (brochure p.4)
+- Tier depths: shallow, standard, tall (brochure p.5)
+- Price lists for 2026 / 2027 / 2028 as proper web tables, not a PDF link (brochure p.16–18)
+- What's included and what's extra: decoration supplement, set-up fee, delivery, stand rental (brochure p.15–16)
+- **Spending guide:** what couples typically spend **(TBC: figures)**
+- **Packages:** cake only / cake + favours / full dessert table **(TBC, after dessert tables)**
+- Wedding cupcakes and dietary cupcakes (already on the site)
+
+### Wedding favours
+- Existing range, refreshed
+- **Cheaper options and new items (TBC, after dessert tables)**
+- Personalising and packaging (brochure p.13)
+
+### Dessert tables *(one page, linked from both Weddings and Celebrations)*
+- **Whole page TBC, after the January test baking**
+- Until then, a short "coming 2027, ask me about it" section
+
+### Real weddings
+- Featured weddings: venue, 4–6 photos, the cake, a short story **(TBC: which weddings and photos)**
+
+### Venues
+- Existing venue pages, kept
+
+---
+
+## Celebrations
+
+### Celebrations (the main celebration page)
+- Brings together the current occasions index
+- Links to the pages below
+
+### Celebration cakes
+- **Priced examples:** real cakes and real prices across sizes, complexity and finishes, with no table **(TBC: which cakes, prices under review)**
+- **Heart and vintage cakes:** a section here to begin with, which could become its own page later **(TBC)**
+
+### Cupcakes
+- Existing, prices under review
+
+### Dessert tables
+- Same page as under Weddings
+
+### Occasion pages (birthday, christening and the others)
+- Kept, so Google still finds them, but probably not in the main menu **(to decide)**
+
+---
+
+## Tasting boxes *(new product line)*
+- A beautiful box of 6 flavours
+- Complimentary with a wedding booking
+- Can also be bought by anyone, as a treat or a gift
+- Collection or posted (brochure p.6: posted Monday by Tracked 24, arrives Tuesday)
+- **TBC:** price, postage price, box design, fixed or chosen flavours
+- Replaces the "sample bag": the site says "5 complimentary", and the brochure says up to 5, with £25 to try before booking, deducted from the deposit
+
+---
+
+## Everything else (in the footer, and linked where it fits)
+- **About:** use the longer "Hi, I'm Katie" story from brochure p.2
+- **Flavours:** new collection names and pastels from the brand guide
+- **Portfolio**, **Testimonials**, **Awards**, **FAQs**, **Delivery**, **Terms**
+
+---
+
+## Things the brochure should gain too
+The brochure should stay in step with the site. Once these are worked out, they'll need adding to it:
+- Tasting boxes (6 flavours, new box)
+- Dessert tables
+- Expanded favours, with prices
+- Packages and the spending guide
+- Real weddings
+- The CakeOS brand look: Licorice, Italiana and gold lines
