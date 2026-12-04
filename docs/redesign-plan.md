@@ -28,6 +28,8 @@ Proposed page-by-page structure: see `site-structure.md`.
 - Optional: Katie styles the table herself, as an extra
 - Some of this may overlap with the wedding favours (C)
 - To do (after January test baking): item list, A/B/C groups, prices, styling price, minimum order
+- Dessert table prices live on the Dessert Tables page, next to the options, not on the Pricing page
+- Tasting boxes stay cakes only; no samples of the treats
 
 ### C. Wedding favours *(expand, with cheaper options)*
 - On hold until dessert tables (B) are worked out, as some items may be shared

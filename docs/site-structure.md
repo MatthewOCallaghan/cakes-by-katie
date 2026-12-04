@@ -25,13 +25,15 @@ Decided so far (4 Dec 2026):
   - "Your Dream Cake" holds the cake styles and design details on one page, photo-led, with the "On this page" bar
   - Order still open to small tweaks
 
-**Weddings dropdown: Katie's draft (4 Dec 2026)**
-1. Your Wedding: a brief intro, the process, maybe venues
-2. Your Dream Cake: a main page linking to sub-pages for shapes, finishes, design details and decorations, each nicely split into its own section
-3. Dessert Tables
-4. Pricing
-5. Tasting Boxes
-6. Favours
+**Weddings dropdown: AGREED (4 Dec 2026), open to tweaks at the design stage**
+1. **Your Wedding:** a brief intro and the process (maybe venues). It shows early on that couples can have "a cake, a dessert table, or both", with a link to each.
+2. **Your Dream Cake:** a main page with photo tiles linking to short sub-pages (shapes and tiers, finishes, flowers, decorations and toppers, stands, and perhaps flavours)
+3. **Pricing:** cake prices. One line links to the Dessert Tables page for those prices.
+4. **Tasting Boxes:** cake flavours only. Dessert table couples can order one to try the cakes, but there are no samples of the treats.
+5. **Dessert Tables:** its options and prices on its own page, as an alternative to a cake as well as an extra
+6. **Favours**
+
+Use Title Case for every menu item.
 
 The main Weddings page has to be the first dropdown item, as people (especially on phones) won't click "Weddings" itself.
 
