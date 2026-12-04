@@ -100,3 +100,30 @@ Homepage decisions so far (Round 6 on the canvas is the current version):
 - Hero photo: needs one landscape photo for desktop (8 of 108 wedding photos are landscape) and a portrait one for phones. Photo or video still to decide.
 - Font sizes to be fine-tuned once the real photos and words are in
 - **Section colours must match on phone and desktop.** Kind words = rosy band; proud moments = soft white with logos in rosy circles with a gold ring; let's talk = rosy band.
+
+---
+
+## Design stage: every other page, round 1 (drafted 4–5 Dec 2026)
+
+Design canvas: https://claude.ai/artifact/HqtCB2AkzTm8RoXNyATci2. It has 20 desktop pages on four canvas pages (Weddings, Celebrations, Portfolio & Flavours, About), all in the homepage round 6 look.
+
+- **Weddings:** Your Wedding · Your Dream Cake · Pricing (2026/27/28 tabs, click in Play) · Tasting Boxes · Dessert Tables · Favours
+- **Celebrations:** Your Celebration · Celebration Cakes · Cupcakes · Dessert Tables · Party Favours · The Tasting Edit · Christmas (seasonal)
+- **Portfolio** (filters work in Play) · **Flavours** (all 34 flavours, new pastels, dietary tags)
+- **About:** Meet Katie · Awards · Testimonials · Delivery · FAQs (accordion works in Play)
+
+Shared pattern: photo header (or a Licorice title on soft white for list pages) → "On this page" bar → rosy and soft white bands alternating → Let's talk (rosy) → black footer.
+
+Open questions raised by the drafts (shown on the pages as "To be confirmed" or [TBC]):
+- Celebration Cakes: which example cakes to show, and their prices; heart and vintage sizes and prices
+- Pricing: amounts for the decoration supplement, set-up fee and stand rental; spending guide figures; packages
+- Tier depths (from the brochure)
+- Tasting box: price before booking (brochure says £25), postage, fixed or chosen flavours, box photo
+- The Tasting Edit: price, name, fixed or chosen flavours
+- Party Favours: party prices and minimums (draft shows the wedding range)
+- Cupcakes: box sizes
+- Delivery: price bands
+- Christmas: order-by and collection dates
+- Awards: details for LuxLife Bake & Brew (2), Prestige 2024/25, LuxLife 2024; Corporate LiveWire logo
+- Dessert tables: everything, after the January test baking
+- Draft copy throughout is a first pass for Katie to edit
