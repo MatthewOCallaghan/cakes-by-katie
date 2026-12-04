@@ -3,11 +3,20 @@
 Draft, 4 Dec 2026. **TBC** marks a space we keep in the design for content that's still being worked out.
 "Brochure p.X" means the content comes from the 2026–28 wedding brochure.
 
-## Main menu
+## Main menu *(still being decided)*
 
-**Weddings** · **Celebrations** · **Tasting boxes** · **Flavours** · **Portfolio** · **About** · *Enquire* (button)
+Mock-ups of three options: https://claude.ai/artifact/7aGDkiaLJ1XGcwDpWihnJH (the visual style there is only a rough sketch, to be redone).
 
-Weddings comes first and gets the most space. Celebrations is still there but sits second.
+Decided so far (4 Dec 2026):
+- Weddings and Celebrations are split, with Weddings first
+- Dropdowns stay short, with a few items each (no big "clothing brand" menus)
+- Portfolio is its own item in the main menu, not inside a dropdown
+- FAQs, Delivery and Testimonials stay in the menu, not only in the footer
+- **Favours, dessert tables and tasting each get separate wedding and celebration pages**, because the information on them is different
+- **Don't group things unless we have to:** favours and dessert tables are separate pages, not one
+- Every section page has an "On this page" bar near the top that jumps straight to each part (e.g. prices), so nobody has to scroll to find things
+
+Superseded below: the single shared Dessert tables page, and the single Tasting boxes page. Both are now split into wedding and celebration versions.
 
 ---
 
