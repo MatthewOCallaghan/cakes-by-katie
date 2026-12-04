@@ -92,3 +92,10 @@ Katie's direction for the homepage:
 - **Then:** Meet Katie → cakes → testimonials and awards
 - **Awards:** a proper homepage section about TWIA. Of the other awards, show only UKWHA and the Weddings & Honeymoons magazine.
 - **Photos:** which photos to use will be chosen later; the mock-ups use placeholders from the portfolio
+
+Homepage decisions so far (Round 6 on the canvas is the current version):
+- Order: black bar with centred logo → big photo with words over it (TWIA badge in a white box) → Hi, I'm Katie → horizontal TWIA logo → recent cakes (with venue names) → kind words (cards) → A few proud moments (TWIA, UKWHA, Weddings & Honeymoons) → Let's talk about your day → black footer
+- Awards: the horizontal TWIA logo goes after "Hi, I'm Katie" (not a banner)
+- Let's talk: no contact form (none set up). Email / WhatsApp / Call buttons. Instagram is shown as "follow along", as Katie doesn't take Instagram messages.
+- Hero photo: needs one landscape photo for desktop (8 of 108 wedding photos are landscape) and a portrait one for phones. Photo or video still to decide.
+- Font sizes to be fine-tuned once the real photos and words are in
