@@ -44,9 +44,9 @@ The main Weddings page has to be the first dropdown item, as people (especially 
 3. **Cupcakes:** starts with a good intro explaining what Katie does, then leads into prices
 4. **Dessert Tables:** the party version, with its own options and prices
 5. **Party Favours**
-6. **[New name needed]:** the tasting box sold as a gift. The name must make it clear it's a tasting box.
+6. **The Tasting Edit** *(leading choice, not final)*: the tasting box sold as a gift. The name must make it clear it's a tasting box. "The Tasting Collection" was liked but doesn't explain enough.
 
-To decide: the date window for each season, and whether Mother's Day and Father's Day get new pages (the site has Christmas, Valentine's and Easter pages already).
+To decide later (Katie is thinking about how far ahead she gets booked up for each date): the date window for each season, and whether Mother's Day and Father's Day get new pages (the site has Christmas, Valentine's and Easter pages already).
 
 Superseded below: the single shared Dessert tables page, and the single Tasting boxes page. Both are now split into wedding and celebration versions.
 
