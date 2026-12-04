@@ -16,6 +16,10 @@ Decided so far (4 Dec 2026):
 - **Don't group things unless we have to:** favours and dessert tables are separate pages, not one
 - Every section page has an "On this page" bar near the top that jumps straight to each part (e.g. prices), so nobody has to scroll to find things
 
+- **No "Real weddings" page.** It would feel too much like a blog, and Katie rarely gets several photos and words from a couple's day. Wedding testimonials go beside the cakes they're about instead.
+- The wedding cake content is too much for one page and needs a better name than "Wedding cakes". It's likely to be split into two pages: cake styles, and design details.
+- **Premium, not a word dump.** Lead with photos and show examples (more than the brochure does), keep the words short, and leave plenty of space.
+
 Superseded below: the single shared Dessert tables page, and the single Tasting boxes page. Both are now split into wedding and celebration versions.
 
 ---
