@@ -80,7 +80,7 @@ Weddings comes first and gets the most space. Celebrations is still there but si
 - Same page as under Weddings
 
 ### Occasion pages (birthday, christening and the others)
-- Kept, so Google still finds them, but probably not in the main menu **(to decide)**
+- Kept, so Google still finds them, but not in the main menu (agreed 4 Dec 2026)
 
 ---
 
