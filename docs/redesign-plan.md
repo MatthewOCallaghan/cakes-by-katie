@@ -19,12 +19,13 @@ Pricing across the whole website needs reviewing as part of this.
 - No table
 - To do: pick the example cakes and confirm their prices
 
-### B. Dessert tables *(new offer, needs working out in depth)*
-- Made up of a cake, small cakes and other baked treats
-- Set price structure using tiers of items, e.g. Option A / B / C items, where the price is built from the mix (say 2 × A + 1 × B + 1 × C = £X)
+### B. Dessert tables *(new offer; test baking in Jan 2027)*
+- Made up of small cakes and other baked treats. Undecided whether a tiered cake is part of the table pricing.
+- Katie will first decide what she offers, then group the items into three categories (A / B / C) of similar time and cost, so that no item loses money
+- The price is built from the mix, e.g. 2 × A + 1 × B + 1 × C = £X
 - Optional: Katie styles the table herself, as an extra
 - Some of this may overlap with the wedding favours (C)
-- To do: item list per tier, prices, styling price, minimum order
+- To do (after January test baking): item list, A/B/C groups, prices, styling price, minimum order
 
 ### C. Wedding favours *(expand, with cheaper options)*
 - On hold until dessert tables (B) are worked out, as some items may be shared
