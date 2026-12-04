@@ -99,3 +99,4 @@ Homepage decisions so far (Round 6 on the canvas is the current version):
 - Let's talk: no contact form (none set up). Email / WhatsApp / Call buttons. Instagram is shown as "follow along", as Katie doesn't take Instagram messages.
 - Hero photo: needs one landscape photo for desktop (8 of 108 wedding photos are landscape) and a portrait one for phones. Photo or video still to decide.
 - Font sizes to be fine-tuned once the real photos and words are in
+- **Section colours must match on phone and desktop.** Kind words = rosy band; proud moments = soft white with logos in rosy circles with a gold ring; let's talk = rosy band.
