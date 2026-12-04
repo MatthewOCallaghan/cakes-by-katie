@@ -79,3 +79,16 @@ Proposed page-by-page structure: see `site-structure.md`.
 - [ ] Cupcakes
 - [ ] Occasions (10 pages: keep all of them, or merge some?)
 - [ ] Delivery pages
+
+---
+
+## Design stage: homepage (started 4 Dec 2026)
+
+Design canvas: https://claude.ai/artifact/LXB9koeLnnR99MMWWsgp9r (Round 1: seven directions; Round 2: Katie's structure)
+
+Katie's direction for the homepage:
+- **Header:** black top bar, logo in the middle (in keeping with the branding)
+- **Hero:** a big visual with the words over it, as on the current site. The TWIA badge stays prominent here.
+- **Then:** Meet Katie → cakes → testimonials and awards
+- **Awards:** a proper homepage section about TWIA. Of the other awards, show only UKWHA and the Weddings & Honeymoons magazine.
+- **Photos:** which photos to use will be chosen later; the mock-ups use placeholders from the portfolio
