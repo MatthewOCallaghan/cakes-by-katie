@@ -48,6 +48,18 @@ The main Weddings page has to be the first dropdown item, as people (especially 
 
 To decide later (Katie is thinking about how far ahead she gets booked up for each date): the date window for each season, and whether Mother's Day and Father's Day get new pages (the site has Christmas, Valentine's and Easter pages already).
 
+**About dropdown: AGREED (4 Dec 2026)**
+1. **Meet Katie:** the longer "Hi, I'm Katie" story from the brochure
+2. **Awards:** UKWHA and any others, plus press if there is any
+3. **Testimonials**
+4. **Delivery**
+5. **FAQs**
+
+Terms goes in the footer and is linked wherever people book or pay.
+
+**Full main menu: AGREED (4 Dec 2026)**
+Weddings ▾ · Celebrations ▾ · Portfolio · Flavours · About ▾ · Enquire (button)
+
 Superseded below: the single shared Dessert tables page, and the single Tasting boxes page. Both are now split into wedding and celebration versions.
 
 ---
