@@ -127,3 +127,26 @@ Open questions raised by the drafts (shown on the pages as "To be confirmed" or 
 - Awards: details for LuxLife Bake & Brew (2), Prestige 2024/25, LuxLife 2024; Corporate LiveWire logo
 - Dessert tables: everything, after the January test baking
 - Draft copy throughout is a first pass for Katie to edit
+
+---
+
+## Weddings: bolder redesign (5–15 Dec 2026) · ON HOLD
+
+Katie found round 1 of the wedding pages too plain: "premium and classy but not basic and boring". The site's job is to **book couples and win awards**.
+
+Same canvas, new pages:
+- **Weddings · bolder ideas:** three directions for Your Wedding (A The Edit, B Noir, C Atelier)
+- **Weddings · combined:** Katie's picks in one page, in two versions that differ only in the timeline
+
+Katie's picks for Your Wedding (15 Dec 2026):
+- Opening from A (big "Your Wedding" title beside a large photo, with the TWIA badge), with **one photo only**, as two felt too busy
+- A's scrolling strip of awards and venues
+- Finishes: B's style finder (click a style to change the photo and description)
+- Recent wedding photos with the venue written underneath
+- "How much cake do you need?" guest slider (75% rule, suggested tiers, 2027 "from" prices)
+- Rosettes: award logos in gold-ring circles
+- Let's talk section kept
+- Reviews included (a large quote over a photo that you can click through)
+- **Dropped:** the month availability calendar (Katie doesn't have fully booked months)
+
+**On hold:** the timeline. Katie is split between A (four steps in a row with photos) and C (four clickable steps), and is getting other opinions. After that, the chosen look is carried through Your Dream Cake, Pricing, Tasting Boxes, Dessert Tables and Favours.
