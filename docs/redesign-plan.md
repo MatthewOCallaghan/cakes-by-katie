@@ -163,3 +163,4 @@ Update 15 Dec 2026: the scrolling strip now shows only the awards and the magazi
 - Pricing rebuilt lighter: calm title opening, prices grouped by two, three and four tiers (only 3 photos needed), one bar for day guests and year, with the suggested size highlighted.
 - Brochure: Katie wants couples to **request** it, not download it, so she can track every enquiry. The wedding Let's talk now has a "Request my brochure" card (names, date, venue) that opens an email or WhatsApp to Katie, already written.
 - Still open: should couples get the brochure before Katie has confirmed their date?
+- The listed prices are Katie's **most popular sizes**, not the full range. Bigger cakes, tall tiers, other shapes and mixed tier sizes are all available. Every page that shows sizes or prices must say so (Pricing, the Your Wedding size finder, the Dream Cake shape builder).
