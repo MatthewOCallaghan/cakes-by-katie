@@ -154,3 +154,7 @@ Katie's picks for Your Wedding (15 Dec 2026):
 Update 15 Dec 2026: the scrolling strip now shows only the awards and the magazine, with no venues. Your Wedding still needs a few tweaks, but those wait until **every page has been designed**. Katie will then gather opinions on the whole site at once, including the timeline choice.
 
 **Your Dream Cake, new look (15 Dec 2026):** drafted on the "Weddings · new look" canvas page, next to Your Wedding. It has an index of six sections (hovering a row changes the photo), a cake shape builder (tiers, round or square, tier depth), finishes as three photos with captions, a flower picker (fresh, pressed, dried, silk, sugar), details and toppers, alternative tiers on black, flavour collection tiles, a review, and Let's talk. Still to confirm: tier depths in inches, dietary notes for fondant, the stand range and rental price, and whether Katie makes sugar flowers herself.
+
+**Design rule (15 Dec 2026):** every page gets its own style of opening, so they don't all look identical. All of them still use the same fonts, gold lines and colours.
+- Your Wedding: a big title beside one large photo
+- Your Dream Cake: a wide photo with a framed title card over its bottom edge
