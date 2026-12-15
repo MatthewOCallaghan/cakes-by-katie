@@ -158,3 +158,8 @@ Update 15 Dec 2026: the scrolling strip now shows only the awards and the magazi
 **Design rule (15 Dec 2026):** every page gets its own style of opening, so they don't all look identical. All of them still use the same fonts, gold lines and colours.
 - Your Wedding: a big title beside one large photo
 - Your Dream Cake: a wide photo with a framed title card over its bottom edge
+
+### Pricing (new look) and brochure requests, 15 Dec 2026
+- Pricing rebuilt lighter: calm title opening, prices grouped by two, three and four tiers (only 3 photos needed), one bar for day guests and year, with the suggested size highlighted.
+- Brochure: Katie wants couples to **request** it, not download it, so she can track every enquiry. The wedding Let's talk now has a "Request my brochure" card (names, date, venue) that opens an email or WhatsApp to Katie, already written.
+- Still open: should couples get the brochure before Katie has confirmed their date?
