@@ -150,3 +150,5 @@ Katie's picks for Your Wedding (15 Dec 2026):
 - **Dropped:** the month availability calendar (Katie doesn't have fully booked months)
 
 **On hold:** the timeline. Katie is split between A (four steps in a row with photos) and C (four clickable steps), and is getting other opinions. After that, the chosen look is carried through Your Dream Cake, Pricing, Tasting Boxes, Dessert Tables and Favours.
+
+Update 15 Dec 2026: the scrolling strip now shows only the awards and the magazine, with no venues. Your Wedding still needs a few tweaks, but those wait until **every page has been designed**. Katie will then gather opinions on the whole site at once, including the timeline choice.
