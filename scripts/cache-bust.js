@@ -1,6 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
+const { absoluteUrl } = require('../utils/urls');
 
 // Content-hashes the built CSS/JS/non-portfolio images/videos and rewrites every reference
 // to them across the built HTML, so browsers can cache these assets for a year without serving
@@ -72,7 +73,8 @@ const EMAIL_SIGNATURE_CACHE = PORTFOLIO_CACHE;
 
 // PDFs keep their filenames for the reason given at the top of this file, and are replaced under
 // them (e.g. a corrected price list), so the same day-long window as the portfolio applies.
-const PDF_PATH = '/pdfs/*';
+const PDF_DIR = 'pdfs';
+const PDF_PATH = `/${PDF_DIR}/*`;
 const PDF_CACHE = PORTFOLIO_CACHE;
 
 // Extensions whose contents are scanned for references to renamed assets.
@@ -128,6 +130,28 @@ function hashEligibleFiles(dirs) {
     return renames;
 }
 
+// Maps each PDF's path to the path search engines should index in its place.
+//
+// Successive price lists are near-identical documents, so Google treats them as duplicates and,
+// with no canonical declared, picks one itself — possibly one with old prices. A PDF has no
+// <head> to put a canonical tag in, so it has to be sent as a Link header instead.
+//
+// The PDF the site links to is the current one. Superseded PDFs stay up because other sites link
+// to them, but point at it. If the site links to no PDF, or to several, there's no single
+// successor to point at, so each PDF is just its own canonical.
+function pdfCanonicals() {
+    const pdfs = listFiles(path.join(DIST_DIR, PDF_DIR))
+        .filter((file) => file.endsWith('.pdf'))
+        .map((file) => `/${PDF_DIR}/${file}`)
+        .sort();
+    const html = listFiles(DIST_DIR)
+        .filter((file) => file.endsWith('.html'))
+        .map((file) => fs.readFileSync(path.join(DIST_DIR, file), 'utf8'));
+    const linked = pdfs.filter((pdf) => html.some((contents) => contents.includes(pdf)));
+
+    return new Map(pdfs.map((pdf) => [pdf, linked.length === 1 ? linked[0] : pdf]));
+}
+
 // Builds Cloudflare Pages' _headers file, giving every path this script just hashed a
 // year-long, immutable Cache-Control — safe because a changed file gets a changed filename.
 //
@@ -142,7 +166,7 @@ function hashEligibleFiles(dirs) {
 // reach into a subdirectory) and one `/images/<category>/*` per subdirectory seen. A directory
 // that was entirely excluded, like images/portfolio, never appears in the renames and so never
 // gets a rule.
-function buildHeadersFile(leafRenames, leafDirs, textDirs) {
+function buildHeadersFile(leafRenames, leafDirs, textDirs, canonicals) {
     const rules = [];
     const add = (path, cacheControl) => rules.push({ path, cacheControl });
 
@@ -225,11 +249,18 @@ function buildHeadersFile(leafRenames, leafDirs, textDirs) {
 # top-level directory can never both match the same path; and a path cannot be both hashed and
 # excluded from hashing, so it cannot pick up both policies. The icons are exact paths rather
 # than a root splat, which would otherwise match every page at the root.
+#
+# Each PDF also gets a rule of its own carrying its canonical URL — see pdfCanonicals in this
+# script. Those set only Link, so they add to the /pdfs/* Cache-Control rule without doubling it.
 `;
 
     const body = rules.map(({ path, cacheControl }) => `${path}\n  Cache-Control: ${cacheControl}\n`).join('\n');
 
-    return `${header}\n${body}`;
+    const canonicalRules = [...canonicals]
+        .map(([pdf, canonical]) => `${pdf}\n  Link: <${absoluteUrl(canonical)}>; rel="canonical"\n`)
+        .join('\n');
+
+    return `${header}\n${body}\n${canonicalRules}`;
 }
 
 // Longest-first so e.g. "/images/foo-1500.avif" is replaced before "/images/foo-150.avif" could
@@ -273,7 +304,7 @@ function run() {
     const renames = new Map([...leafRenames, ...textRenames]);
     rewriteReferences(renames, REWRITABLE_EXTENSIONS);
 
-    fs.writeFileSync(HEADERS_PATH, buildHeadersFile(leafRenames, HASHED_LEAF_DIRS, HASHED_TEXT_DIRS));
+    fs.writeFileSync(HEADERS_PATH, buildHeadersFile(leafRenames, HASHED_LEAF_DIRS, HASHED_TEXT_DIRS, pdfCanonicals()));
 
     console.log(`[cache-bust] Hashed ${renames.size} file(s).`);
 }

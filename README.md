@@ -102,6 +102,8 @@ unmatched routes automatically.
 Redirects live in `src/_redirects`, copied to `dist/_redirects` as-is. PDFs in `src/pdfs` are
 published under their own filenames, unhashed, because other sites and search engines link to
 them — so to update a price list, replace the file under the same name rather than renaming it.
+If you do add a new PDF instead, link to it from the site in place of the old one: the old PDF
+stays up, but the build tells search engines to index the linked one (a canonical `Link` header).
 
 # Notes for Mum
 
