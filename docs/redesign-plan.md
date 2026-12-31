@@ -164,3 +164,10 @@ Update 15 Dec 2026: the scrolling strip now shows only the awards and the magazi
 - Brochure: Katie wants couples to **request** it, not download it, so she can track every enquiry. The wedding Let's talk now has a "Request my brochure" card (names, date, venue) that opens an email or WhatsApp to Katie, already written.
 - Still open: should couples get the brochure before Katie has confirmed their date?
 - The listed prices are Katie's **most popular sizes**, not the full range. Bigger cakes, tall tiers, other shapes and mixed tier sizes are all available. Every page that shows sizes or prices must say so (Pricing, the Your Wedding size finder, the Dream Cake shape builder).
+
+## Options for every page and section (31 Dec 2026)
+
+Katie asked for several looks for every page and section, each with a top pick, so she can review them in one go. They're on the same canvas, on five new pages: Everywhere & Home, Weddings, Celebrations, Portfolio & Flavours, About & Info.
+- 207 boards: each row is one section, with looks A, B and C side by side (★ marks my pick) and a pink note explaining why.
+- All of them use one shared look (Licorice titles, Italiana capitals, gold foil lines, fine gold inner frames, arches and round photos), so any mix of picks stays cohesive.
+- Left out as redundant: occasion pages in the menu (one shared template instead), the old Wedding occasion page, the products and occasions index pages, the sample bag (replaced by tasting boxes). The Downe House and venue pages stay as they are, for Google.
